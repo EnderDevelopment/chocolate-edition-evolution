@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chocolateedition",
+  "version": "1.0.0",
+  "name": "Chocolate Edition",
+  "description": "Chocolate Edition, updated to a modern Minecraft version. Adds chocolate bars, cocoa drinks and more.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.chocolateedition.ChocolateEditionMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
